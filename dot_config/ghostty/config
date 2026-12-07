@@ -1,4 +1,4 @@
-theme = light:Catppuccin Latte,dark:Rose Pine Moon
+theme = light:Monospace Light,dark:Monospace Dark
 font-family = Ioskeley Mono Term
 font-family = FiraCode
 font-size = 11
