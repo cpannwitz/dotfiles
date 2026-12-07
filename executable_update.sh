@@ -13,9 +13,9 @@ echo "==> Update, Upgrade and Cleanup Homebrew"
 # Update the formulaes and Homebrew itself:
 brew update
 # HOMEBREW CASKS
-brew upgrade --cask --greedy
+brew upgrade --cask --greedy -y
 # Upgrade all formulaes:
-brew upgrade --greedy-auto-updates
+brew upgrade --greedy-auto-updates -y
 # Uninstall unused old versions of formulaes:
 brew cleanup --prune=all
 
@@ -28,9 +28,6 @@ echo "==> Install / Update NVM Node Versions"
 export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
 
-# Install Node 22 version.
-nvm install 22 --skip-default-packages --latest-npm
-
 # Install Node 24 version.
 nvm install 24 --skip-default-packages --latest-npm
 
@@ -41,7 +38,7 @@ nvm alias default 26
 nvm use 26
 
 # Versions we want to KEEP installed.
-KEEP_VERSIONS=("22" "24" "26")
+KEEP_VERSIONS=("24" "26")
 
 # ---------------------------------------------------------------------------
 # Cleanup NVM Node Versions
