@@ -1,4 +1,5 @@
-theme = light:Monospace Light,dark:Monospace Dark
+# theme = light:Monospace Light,dark:Monospace Dark
+theme = Monospace Dark
 font-family = Ioskeley Mono Term
 font-family = FiraCode
 font-size = 11
