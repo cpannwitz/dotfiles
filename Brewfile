@@ -1,7 +1,8 @@
-tap "dannystewart/apps"
+tap "dannystewart/apps", trusted: { casks: ["volumehud"] }
 tap "j-256/tap"
 tap "mongodb/brew", trusted: true
 tap "oven-sh/bun", trusted: true
+tap "stablyai/orca"
 tap "theboredteam/boring-notch", "https://github.com/TheBoredTeam/homebrew-boring-notch", trusted: true
 # Simple, modern, secure file encryption
 brew "age"
@@ -67,6 +68,8 @@ brew "nano"
 brew "pkgconf"
 # Fast, disk space efficient package manager
 brew "pnpm"
+# PDF rendering library (based on the xpdf-3.0 code base)
+brew "poppler"
 # Language Server for Postgres
 brew "postgres-language-server"
 # Object-relational database system
@@ -89,6 +92,8 @@ brew "starship"
 brew "supabase"
 # Send macOS User Notifications from the command-line
 brew "terminal-notifier"
+# Extremely fast LaTeX formatter written in Rust
+brew "tex-fmt"
 # Watch files and take action when they change
 brew "watchman"
 # Internet file retriever
@@ -119,7 +124,7 @@ cask "android-platform-tools"
 cask "appcleaner"
 # Display management tool
 cask "betterdisplay"
-# Desktop password and login vault
+# Open source desktop password manager with encrypted vault and autofilling
 cask "bitwarden"
 # Volume booster and equaliser software
 cask "boom-3d"
@@ -135,17 +140,29 @@ cask "claude-status-bar"
 cask "dbeaver-community"
 # Web browser
 cask "firefox@developer-edition"
+# Fira Code patched with Nerd Fonts developer icons
 cask "font-fira-code-nerd-font"
+# Icon font for interface symbols and brand logos
 cask "font-fontawesome"
+# Geist Mono patched with Nerd Fonts developer icons
 cask "font-geist-mono-nerd-font"
+# Hack patched with Nerd Fonts developer icons
 cask "font-hack-nerd-font"
+# Monospaced typeface by Raph Levien
 cask "font-inconsolata"
+# Inconsolata patched with Nerd Fonts developer icons
 cask "font-inconsolata-nerd-font"
+# Type family for source code designed by David Jonathan Ross
 cask "font-input"
+# Iosevka patched with Nerd Fonts developer icons
 cask "font-iosevka-nerd-font"
+# Iosevka Term patched with Nerd Fonts developer icons
 cask "font-iosevka-term-nerd-font"
+# Geometric coding typeface based on Iosevka
 cask "font-ioskeley-mono"
+# Five monospaced coding families with matching character widths
 cask "font-monaspace"
+# Mononoki patched with Nerd Fonts developer icons
 cask "font-mononoki-nerd-font"
 # Terminal emulator that uses platform-native UI and GPU acceleration
 cask "ghostty"
@@ -161,8 +178,6 @@ cask "headlamp"
 cask "heynote"
 # Tool to optimise images to a smaller size
 cask "imageoptim"
-# Keyboard customiser
-cask "karabiner-elements"
 # File archiver
 cask "keka"
 # Kubernetes IDE
@@ -173,16 +188,22 @@ cask "linearmouse"
 cask "macdroid"
 # Controls and monitors all fans on Apple computers
 cask "macs-fan-control"
+# Full TeX Live distribution with GUI applications
+cask "mactex"
 # VPN client
 cask "mullvad-vpn"
 # Menu bar utility for toggling dark mode
 cask "nightfall"
 # App to write, plan, collaborate, and get organised
 cask "notion"
+# Knowledge base that works on top of a local folder of plain text Markdown files
+cask "obsidian"
 # Finds large, unwanted files and deletes them
 cask "omnidisksweeper"
 # Replacement for Docker Desktop
 cask "orbstack"
+# IDE for orchestrating AI coding agents across terminals and worktrees
+cask "stablyai/orca/orca", trusted: true
 # Administration and development platform for PostgreSQL
 cask "pgadmin4"
 cask "qlimagesize"
@@ -210,8 +231,6 @@ cask "telegram"
 cask "visual-studio-code"
 # Open-source code editor
 cask "visual-studio-code@insiders"
-# Bring back the pre-Tahoe macOS volume and brightness HUDs
-cask "dannystewart/apps/volumehud", trusted: true
 # Native desktop client for WhatsApp
 cask "whatsapp"
 # Multiplayer code editor
